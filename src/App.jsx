@@ -1,10 +1,12 @@
 import Index from "./pages/card/index";
 
 
+
 function App() {
+ 
   return (
     <>
-      <Index/>
+      <Index />
     </>
   )
 }
